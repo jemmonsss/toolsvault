@@ -1,18 +1,14 @@
 ---
 title: "About"
-description: "About ToolsVault"
+description: "A little about ToolsVault and its fresh start."
 permalink: /about/
 layout: default
 ---
 <div class="about-page">
     <h1>About ToolsVault</h1>
     <div class="content">
-        <p>ToolsVault is a curated collection of developer tools, designed to help you discover, compare, and access the best resources for your workflow.</p>
-        <p>Each tool in the vault is tracked in a simple markdown file with consistent metadata, making it easy to add new tools without touching any code.</p>
-        <h2>How to Add a Tool</h2>
-        <p>1. Copy <code>_tools/example.md</code> to <code>_tools/your-tool.md</code><br>
-        2. Edit the frontmatter and description<br>
-        3. Commit and push</p>
-        <p>Contributions welcome! Open a pull request on <a href="{{ site.github }}">GitHub</a>.</p>
+        <p>ToolsVault is an independent project with a simple idea: make a small, thoughtful place on the web for useful things.</p>
+        <p>We’re starting fresh while keeping the identity that got us here: a clear, friendly experience, a quiet dark theme, and no unnecessary complexity.</p>
+        <p>This site is a work in progress. Follow along on the <a href="{{ site.github }}" target="_blank" rel="noopener noreferrer">project on GitHub</a>.</p>
     </div>
 </div>

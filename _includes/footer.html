@@ -2,29 +2,23 @@
     <div class="container">
         <div class="footer-cols">
             <div class="footer-col">
-                <h4>Navigate</h4>
+                <h4>Explore</h4>
                 <ul>
-                    <li><a href="{{ '/' | absolute_url }}">Home</a></li>
-                    <li><a href="/about/">About</a></li>
-                    <li><a href="/blog/">Blog</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Feeds</h4>
-                <ul>
-                    <li><a href="{{ '/' | absolute_url }}feed.xml">RSS Feed</a></li>
-                    <li><a href="{{ '/' | absolute_url }}sitemap.xml">Sitemap</a></li>
+                    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+                    <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+                    <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
                 </ul>
             </div>
             <div class="footer-col">
                 <h4>Project</h4>
                 <ul>
-                    <li><a href="{{ site.github }}" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="{{ site.github }}" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="{{ '/' | relative_url }}feed.xml">RSS feed</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; {{ 'now' | date: "%Y" }} ToolsVault. Built for everyone. Created by J_emmons_07. <a href="{{ site.github }}" target="_blank" rel="noopener">Star on GitHub</a></p>
+            <p>&copy; {{ 'now' | date: "%Y" }} ToolsVault. Built with care by J_emmons_07.</p>
         </div>
     </div>
 </footer>
